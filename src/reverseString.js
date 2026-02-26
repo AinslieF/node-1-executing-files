@@ -11,8 +11,19 @@
 // -------------------------------------
 
 const inputString = "Javascript Rocks!";
+// This is the text I want to reverse
 let reversedString = "";
+// This will store the reversed text that is why it's empty
 
 // Your code here
 
-console.log(reversedString);
+// Start at the last character in the string
+// Then keep moving backwards until I reach the first character
+for (let i = inputString.length - 1; i >= 0; i--) {
+
+  // Take the character at position i
+  // & Add it to the new reversed string
+  reversedString += inputString[i];
+}
+
+console.log(reversedString); //logs the new reverseString
